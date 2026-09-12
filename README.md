@@ -1,4 +1,4 @@
-Update to 4.6.1 with demos, components, and better code structure upcoming
+# overhaul in the making.
 
 # Godot Steam Multiplayer
 
